@@ -41,11 +41,9 @@ End-to-end flow:
    it uploads all images in parallel, then submits; a **Submitted** alert shows the confirmation id and
    **Start new capture** resets the flow.
 
-Happy-path walkthrough (video):
+Happy-path walkthrough — [watch on YouTube](https://youtube.com/shorts/AdRYhgpJ-aM):
 
-<video src="https://github.com/tecnobeto/VehicleDataCapture/raw/main/docs/flow-app.mov" controls muted width="320"></video>
-
-> If the inline player doesn't load, [download / open the recording](docs/flow-app.mov).
+<a href="https://youtube.com/shorts/AdRYhgpJ-aM"><img src="https://img.youtube.com/vi/AdRYhgpJ-aM/hqdefault.jpg" width="320" alt="App flow — watch on YouTube"></a>
 
 ## Architecture
 MVVM with a Repository and a Remote Data Source, organized as Clean Architecture layers.
